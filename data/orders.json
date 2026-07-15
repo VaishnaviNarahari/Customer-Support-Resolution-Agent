@@ -1,0 +1,22 @@
+{
+  "A4821": {
+    "orderId": "A4821",
+    "status": "In transit, 5 days late",
+    "carrier": "FastShip",
+    "eta": "2 business days",
+    "items": [{ "name": "Wireless earbuds", "qty": 1 }],
+    "customer": "Alex",
+    "total": 79.99,
+    "goodwillEligible": true
+  },
+  "B1290": {
+    "orderId": "B1290",
+    "status": "Delivered",
+    "carrier": "ParcelBird",
+    "eta": "Delivered",
+    "items": [{ "name": "Running shoes", "qty": 1 }],
+    "customer": "Morgan",
+    "total": 120.0,
+    "goodwillEligible": false
+  }
+}

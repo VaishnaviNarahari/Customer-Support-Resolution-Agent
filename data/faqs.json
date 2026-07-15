@@ -1,0 +1,30 @@
+[
+  {
+    "id": "F-01",
+    "title": "Order status lookup",
+    "question": "How do I check my order status?",
+    "answer": "Use the order number to check carrier status, shipping ETA, and on-time estimate. If the order is late, apologize and explain the expected arrival date based on the latest shipping update.",
+    "tags": ["order", "status", "shipping", "ETA", "faq"]
+  },
+  {
+    "id": "F-02",
+    "title": "Return and refund timeline",
+    "question": "What is your refund policy?",
+    "answer": "Refund eligibility is verified against the original order. Standard refunds take 3-5 business days after approval. Goodwill credits and small refunds may be applied automatically within policy caps.",
+    "tags": ["refund", "return", "faq", "timeline"]
+  },
+  {
+    "id": "F-03",
+    "title": "Password reset procedure",
+    "question": "How can I reset my password?",
+    "answer": "Send a secure password reset link to the customer email on file. Never ask the customer to share their password. Escalate account closure requests to a human.",
+    "tags": ["password", "reset", "account", "faq"]
+  },
+  {
+    "id": "F-04",
+    "title": "Complaint escalation",
+    "question": "What happens if a customer threatens legal action?",
+    "answer": "Escalate immediately. Do not resolve the ticket automatically. Capture the complaint language, preserve the ticket context, and route it to human support for review.",
+    "tags": ["legal", "complaint", "escalation", "faq"]
+  }
+]

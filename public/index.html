@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Support Resolution Agent</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Support AI Demo</p>
+          <h1>Customer Support Resolution Agent</h1>
+          <p class="summary">Classifies tickets, calls order tools, enforces a human gate, and traces every decision for governance.</p>
+        </div>
+        <div class="hero-badge">Live demo</div>
+      </header>
+
+      <section class="panel grid-2">
+        <div class="card input-card">
+          <h2>Ticket composer</h2>
+          <textarea id="ticketInput" rows="7" placeholder="Enter customer ticket text here..."></textarea>
+          <button id="sendButton">Analyze ticket</button>
+          <p class="hint">Try: “Where is my order A4821? It's 5 days late.”</p>
+        </div>
+
+        <div class="card results-card">
+          <h2>Agent output</h2>
+          <div class="status-row">
+            <div><strong>Ticket type:</strong> <span id="ticketType">-</span></div>
+            <div><strong>Action:</strong> <span id="action">-</span></div>
+            <div><strong>Confidence:</strong> <span id="confidence">-</span></div>
+          </div>
+          <div class="output-box" id="responseBox">Submit a ticket to see the agent response.</div>
+          <div class="meta-grid">
+            <div><strong>Citations</strong><ul id="citations"></ul></div>
+            <div><strong>Tool calls</strong><ul id="tools"></ul></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel audit-panel">
+        <h2>Audit trail</h2>
+        <div id="auditFeed" class="audit-feed"><em>No audit entries yet.</em></div>
+      </section>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
